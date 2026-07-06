@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Furo Home - Premium Furniture</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#1c1b1b",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed": "#dbe9a9",
+                        "on-secondary-fixed-variant": "#4f453c",
+                        "error": "#ba1a1a",
+                        "primary": "#86452a",
+                        "tertiary-fixed-dim": "#bfcd8f",
+                        "secondary-container": "#f0e0d3",
+                        "on-surface-variant": "#53433d",
+                        "surface-dim": "#dcd9d9",
+                        "surface": "#fcf9f8",
+                        "surface-container-low": "#f6f3f2",
+                        "on-tertiary-container": "#ecfab8",
+                        "surface-container-lowest": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#313030",
+                        "background": "#fcf9f8",
+                        "on-error-container": "#93000a",
+                        "outline": "#86736c",
+                        "tertiary": "#505b29",
+                        "surface-variant": "#e5e2e1",
+                        "surface-container-high": "#eae7e7",
+                        "on-tertiary-fixed-variant": "#404b1b",
+                        "primary-fixed-dim": "#ffb59a",
+                        "primary-fixed": "#ffdbce",
+                        "primary-container": "#a45c40",
+                        "on-primary-fixed": "#380d00",
+                        "inverse-on-surface": "#f3f0ef",
+                        "secondary-fixed-dim": "#d3c4b8",
+                        "on-tertiary-fixed": "#171e00",
+                        "on-secondary-container": "#6e6259",
+                        "secondary": "#685c53",
+                        "secondary-fixed": "#f0e0d3",
+                        "on-primary-fixed-variant": "#72351c",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#1c1b1b",
+                        "inverse-primary": "#ffb59a",
+                        "tertiary-container": "#68743f",
+                        "surface-container": "#f0eded",
+                        "surface-container-highest": "#e5e2e1",
+                        "surface-bright": "#fcf9f8",
+                        "on-secondary-fixed": "#221a13",
+                        "on-primary-container": "#fff1ec",
+                        "outline-variant": "#d9c2ba",
+                        "surface-tint": "#904c31",
+                        "on-tertiary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "margin-mobile": "20px",
+                        "base": "8px",
+                        "gutter": "24px",
+                        "margin-desktop": "64px",
+                        "section-gap": "120px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "label-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "display-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "1", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden">
+<!-- Header (TopNavBar component) -->
+<header class="bg-surface/90 dark:bg-surface-dim/90 sticky top-0 full-width backdrop-blur-md bg-surface dark:bg-surface-dim shadow-sm shadow-[0_4px_20px_rgba(164,92,64,0.05)] z-50">
+<div class="max-w-container-max mx-auto px-margin-desktop flex justify-between items-center h-20 w-full md:px-margin-desktop px-margin-mobile">
+<!-- Brand -->
+<a class="font-headline-md text-headline-md font-semibold text-primary dark:text-primary-fixed-dim" href="#">
+                Furo Home
+            </a>
+<!-- Navigation Links (Web only) -->
+<nav class="hidden md:flex items-center space-x-gutter">
+<a class="text-primary dark:text-primary-fixed-dim border-b-2 border-primary dark:border-primary-fixed-dim pb-1 font-label-md text-label-md" href="#">Inicio</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors hover:scale-102 transition-transform duration-300 ease-out font-label-md text-label-md" href="#">Productos</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors hover:scale-102 transition-transform duration-300 ease-out font-label-md text-label-md" href="#">Sillón Comprimido</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors hover:scale-102 transition-transform duration-300 ease-out font-label-md text-label-md" href="#">Sillas &amp; Sillones</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors hover:scale-102 transition-transform duration-300 ease-out font-label-md text-label-md" href="#">Alfombras</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary transition-colors hover:scale-102 transition-transform duration-300 ease-out font-label-md text-label-md" href="#">Contacto</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center space-x-4">
+<a class="hidden md:inline-flex items-center justify-center px-6 py-2 bg-on-background text-on-primary rounded font-label-md text-label-md hover:scale-102 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined mr-2" style="font-variation-settings: 'FILL' 1;">chat</span> WhatsApp
+                </a>
+<button class="text-primary dark:text-primary-fixed-dim hover:scale-102 transition-transform duration-300">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-8 right-8 z-50 bg-[#25D366] text-white p-4 rounded-xl shadow-[0_4px_20px_rgba(37,211,102,0.3)] hover:scale-105 transition-transform duration-300 flex items-center justify-center" href="#">
+<svg class="bi bi-whatsapp" fill="currentColor" height="24" viewbox="0 0 16 16" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"></path>
+</svg>
+</a>
+<!-- Main Content Canvas -->
+<main>
+<!-- Hero Section -->
+<section class="relative w-full h-[819px] min-h-[600px] flex items-center justify-center overflow-hidden bg-surface-container-low">
+<div class="absolute inset-0 bg-cover bg-center opacity-90 mix-blend-multiply w-full h-full" data-alt="A highly detailed, ultra-realistic lifestyle photograph of a luxurious, sunlit living room featuring a plush, premium terracotta-colored sofa. The room is styled with elegant, minimalist decor, natural textures, and a large window casting soft, warm light across a textured cream rug. The aesthetic is high-end architectural digest, inviting and serene." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDWGYpZzFDvbrTXhTKFY3spVPuccsi0yrvbVQbQHXCn9-QF31zaXWx-QnstkC9GYJr1JwqtLneoilggzHfC6CNrvXXFM5DYF7AmJyY31e_mEPIeLAENYSDmVNZlmN91O3BTv6PwG7je-MQjTu0IsWq-oFa63j6XKRaXbH1GcjQbvtyu_JAGUnFw1Yh3uYZUJl30wRdFLun8-pIKtQ-5DQUVjPJeVYN2BVZonEPi378OUxnlP4DqPDN6Im0ShxzgSwT9sF9I0DoFLgWY')"></div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary-container mb-6 max-w-4xl mx-auto drop-shadow-sm">Sillones premium que llegan en caja a tu puerta</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl mx-auto">Envío gratis a todo el país y 6 cuotas sin interés</p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<a class="inline-block px-8 py-4 bg-primary text-on-primary font-label-md text-label-md hover:scale-102 transition-transform duration-300 w-full sm:w-auto text-center shadow-[0_4px_12px_rgba(164,92,64,0.2)]" href="#">Ver sillones</a>
+<a class="inline-flex items-center justify-center px-8 py-4 bg-on-background text-on-primary font-label-md text-label-md hover:scale-102 transition-transform duration-300 w-full sm:w-auto text-center border border-on-background" href="#">
+<span class="material-symbols-outlined mr-2" style="font-variation-settings: 'FILL' 1; color: #25D366;">chat</span> Hablar por WhatsApp
+                    </a>
+</div>
+</div>
+<!-- Decorative ambient element -->
+<div class="absolute bottom-0 left-0 w-full h-32 bg-gradient-to-t from-background to-transparent"></div>
+</section>
+<!-- Benefits Bar -->
+<section class="py-12 bg-surface border-b border-surface-variant">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-3">local_shipping</span>
+<p class="font-label-sm text-label-sm text-on-surface">Envío gratis a todo el país</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-3">credit_card</span>
+<p class="font-label-sm text-label-sm text-on-surface">6 cuotas sin interés</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-3">inventory_2</span>
+<p class="font-label-sm text-label-sm text-on-surface">Sillones comprimidos en caja</p>
+</div>
+<div class="flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-3xl mb-3">storefront</span>
+<p class="font-label-sm text-label-sm text-on-surface">Showroom en Mar del Plata</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Placeholder for Features / Categories -->
+<section class="py-section-gap max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<h2 class="font-headline-md text-headline-md text-on-background mb-12 text-center">Explora Nuestras Colecciones</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Category 1 -->
+<div class="group cursor-pointer relative overflow-hidden rounded-sm bg-surface-container-low aspect-[4/5]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A sleek, modern compressed sofa elegantly unboxing itself in a minimalist, sun-drenched studio apartment. Soft terracotta accents, natural wood flooring, and warm, inviting lighting highlight the premium texture of the sofa fabric." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCwdfUzSYxoZsvHlkgeCyWRIjk2exIOmV41Z4thqVfY2CQRLkmqqCbAZHXGuIOOvoStaTHUh6jv87mJQBM-6q3wJT3kQZwSSL9NJ-p8pSLlgQdUIqFAkle_Re1SMGxLJxvigr9BY_yQBKFwTUmj-mrd_o27EbgA7rQGNKrGOFyzZyDeRvk90RCu2A_hZjpxatlbUxQ0nQOtegUWQFUSLNAgRRH2cHhQOm5G48E4d1LV_dM03ALOV2kYJC8qnxqrwJ-CemmuXTzJFZBa')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<h3 class="font-headline-sm text-headline-sm text-on-primary mb-2">Sillón Comprimido</h3>
+<div class="flex items-center text-on-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="font-label-sm text-label-sm mr-2">Ver Colección</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Category 2 -->
+<div class="group cursor-pointer relative overflow-hidden rounded-sm bg-surface-container-low aspect-[4/5]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A curated collection of elegant accent chairs and armchairs arranged tastefully in a sophisticated, gallery-like space. The palette features sand and cream tones, creating a calm, high-end editorial atmosphere with soft, natural shadows." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBJvzaIfqvTz0m_VO-J48BWU1Id6c6qErZpeqGSOT9pTOrFnkKKF_-0CdR4UxJfF65WdurOrVhpQrMOm6nHLpDEY9mfK6eEmrj_WJlYwdio35Bs8vJsX9Xk1r1QT3-oafnLpNmp_GfYH87V_S0gTPa_4xhxxoYBw9VIL_HvT_dHJ9IufL8NNCl8uKb7fwqpK-B57weWn8Xk0YT1dCzlyuW4UsiPIRq2Y8WCJfGJ8GYnseyQf_9LzXZATs5vLT3uZmDGPdGEkB2jP7P3')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<h3 class="font-headline-sm text-headline-sm text-on-primary mb-2">Sillas &amp; Sillones</h3>
+<div class="flex items-center text-on-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="font-label-sm text-label-sm mr-2">Ver Colección</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Category 3 -->
+<div class="group cursor-pointer relative overflow-hidden rounded-sm bg-surface-container-low aspect-[4/5]">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A close-up, highly detailed shot of a luxurious, textured cream rug laid on a warm hardwood floor. Soft natural light grazing across the surface highlights the deep, plush pile and premium quality of the materials. Minimalist, high-end aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAsAyUYGUnfiM980CD3Od1fGyeSK_Z62juzyNK3kcYgDJTHiZFj3OLbnhvA4lsRb93EKgQM3pkz0tWuqwSOh-Mj10FPlcKdpEfRCu8L_h_SWjz_EIPB-o2wp8KQ6_FNXrc-ukzoJdZOohcp0Tdex_pMf9633bvwWgL9lngjX135hnnSu0iDT0hC1Zaz_0hLJa6-1bLxcbch_2v1KhoOzrhGKPI7pSqrEtYrdJbyWhN1_XrMYQj8nUUUDIAVgRuuEKKU4xygtQ9wP5xO')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<h3 class="font-headline-sm text-headline-sm text-on-primary mb-2">Alfombras</h3>
+<div class="flex items-center text-on-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<span class="font-label-sm text-label-sm mr-2">Ver Colección</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer component -->
+<footer class="bg-surface-container dark:bg-surface-container-high bg-surface-container-low dark:bg-surface-container-highest mt-section-gap">
+<div class="max-w-container-max mx-auto px-margin-desktop py-section-gap grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop">
+<!-- Brand Column -->
+<div class="col-span-1 md:col-span-1 flex flex-col space-y-4">
+<span class="font-headline-sm text-headline-sm font-bold text-primary dark:text-primary-fixed-dim">Furo Home</span>
+<p class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim">
+                    Transformando espacios con diseño, calidad y confort, directo a tu puerta.
+                </p>
+</div>
+<!-- Links Column -->
+<div class="col-span-1 md:col-span-2 grid grid-cols-2 gap-4">
+<div class="flex flex-col space-y-2">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant uppercase tracking-wider mb-2">Navegación</h4>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary underline transition-all focus:ring-2 focus:ring-primary inline-block w-fit" href="#">Ubicación</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary underline transition-all focus:ring-2 focus:ring-primary inline-block w-fit" href="#">Guía de Compra</a>
+</div>
+<div class="flex flex-col space-y-2">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant uppercase tracking-wider mb-2">Legal</h4>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary underline transition-all focus:ring-2 focus:ring-primary inline-block w-fit" href="#">Garantía</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary underline transition-all focus:ring-2 focus:ring-primary inline-block w-fit" href="#">Términos y Condiciones</a>
+</div>
+</div>
+<!-- Copyright Column -->
+<div class="col-span-1 flex flex-col justify-end text-left md:text-right">
+<p class="font-label-sm text-label-sm text-secondary dark:text-secondary-fixed-dim">
+                    © 2024 Furo Home. Todos los derechos reservados.
+                </p>
+</div>
+</div>
+</footer>
+</body></html>
